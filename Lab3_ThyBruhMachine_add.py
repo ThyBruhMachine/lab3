@@ -13,4 +13,6 @@ items.append("keyboard")
 items.append("monitor")
 items.append("desk")
 
-print(sorted(items, reverse=True))
+reverse_list = sorted(items, reverse=True)
+
+print(reverse_list)
