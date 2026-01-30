@@ -11,3 +11,6 @@ from Lab3_ThyBruhMachine_add import reverse_list
 reverse_list.pop(4)
 reverse_list.insert(4, "binoculars")
 
+print(reverse_list[0:3])
+print(reverse_list[4])
+print(reverse_list[5:])
