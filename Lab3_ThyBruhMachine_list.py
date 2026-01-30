@@ -7,3 +7,5 @@ Ryan Adkins
 """
 
 items = ["food", "water", "books", "clothes", "phone", "laptop", "charger", "headphones", "notebook", "pen"]
+print (f"Total number of items: {len(items)}")
+print(f"Items in alphabetical order: {sorted(items)}")
