@@ -3,5 +3,7 @@ Lab 3: list
 Creates a list and prints the total number of items and also prints the list alphabetically.
 
 Ryan Adkins 
-6/12/2024
+6/12/2026
 """
+
+items = ["food", "water", "books", "clothes", "phone", "laptop", "charger", "headphones", "notebook", "pen"]
